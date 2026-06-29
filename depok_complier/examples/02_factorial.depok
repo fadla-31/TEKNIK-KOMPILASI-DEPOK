@@ -1,0 +1,11 @@
+# Hitung faktorial pake rekursif
+bentukan hitungFaktorial(n) {
+  kalau (n <= 1) {
+    pulgkam 1;
+  } amsyong {
+    pulgkam n * hitungFaktorial(n - 1);
+  }
+}
+
+bocah angka = 5;
+teriak(hitungFaktorial(angka));

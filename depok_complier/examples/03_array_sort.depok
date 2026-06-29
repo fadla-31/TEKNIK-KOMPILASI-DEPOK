@@ -1,0 +1,19 @@
+# Bubble sort simpel gaya Depok
+bocah listAngka = [5, 3, 8, 1];
+bocah n = 4;
+
+bocah i = 0;
+ngepot (i < n) {
+  bocah j = 0;
+  ngepot (j < n - i - 1) {
+    kalau (listAngka[j] > listAngka[j + 1]) {
+      bocah temp = listAngka[j];
+      listAngka[j] = listAngka[j + 1];
+      listAngka[j + 1] = temp;
+    }
+    j = j + 1;
+  }
+  i = i + 1;
+}
+
+teriak(listAngka);

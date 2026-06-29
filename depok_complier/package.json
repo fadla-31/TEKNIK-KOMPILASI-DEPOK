@@ -1,0 +1,17 @@
+{
+  "name": "depok-compiler",
+  "version": "1.0.0",
+  "description": "Compiler bahasa pemrograman lokal Depok",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/index.js"
+  },
+  "keywords": [
+    "compiler",
+    "depok",
+    "language"
+  ],
+  "author": "Anak Depok Asli",
+  "license": "MIT"
+}

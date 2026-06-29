@@ -1,0 +1,17 @@
+bentukan cekDiskon(umur, harga) {
+  bocah hasil = harga;
+  kalau (umur < 17) {
+    teriak("Diskon bocah Margonda aktif!");
+    hasil = harga - (harga * 0.2);
+  } amsyong {
+    teriak("Harga normal ya tong.");
+  }
+  pulgkam hasil;
+}
+
+bocah umurGua = 15;
+bocah hargaBelimbing = 50000;
+bocah total = cekDiskon(umurGua, hargaBelimbing);
+
+teriak("Total bayar:");
+teriak(total);
